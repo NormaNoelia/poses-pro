@@ -1,0 +1,37 @@
+Fecha,Usuario,Ejercicio,Repeticiones_Totales,Correctas,Incorrectas,Porcentaje_Correctas,Errores
+2025-09-05 00:00:00,Ana,Sentadilla (Squat),11,9,2,81.82,Rodilla adelantada
+2025-09-07 00:00:00,Ana,Sentadilla (Squat),9,7,2,77.78,Rodilla adelantada
+2025-09-09 00:00:00,Ana,Sentadilla (Squat),23,21,2,91.3,Rodilla adelantada
+2025-09-11 00:00:00,Ana,Flexiones (Push-up),14,11,3,78.57,Espalda muy inclinada
+2025-09-13 00:00:00,Ana,Sentadilla (Squat),8,7,1,87.5,Sentadilla no profunda
+2025-09-01 00:00:00,Carlos,Flexiones (Push-up),14,11,3,78.57,Sentadilla no profunda
+2025-09-03 00:00:00,Carlos,Sentadilla (Squat),13,8,5,61.54,Hiperextensión de brazo
+2025-09-05 00:00:00,Carlos,Flexiones (Push-up),11,7,4,63.64,Cuerpo no recto
+2025-09-07 00:00:00,Carlos,Sentadilla (Squat),15,9,6,60.0,Espalda muy inclinada
+2025-09-09 00:00:00,Carlos,Flexiones (Push-up),17,10,7,58.82,Sentadilla no profunda
+2025-09-11 00:00:00,Carlos,Sentadilla (Squat),21,12,9,57.14,Hiperextensión de brazo
+2025-09-13 00:00:00,Carlos,Sentadilla (Squat),23,14,9,60.87,Espalda muy inclinada
+2025-09-02 00:00:00,María,Flexiones (Push-up),20,16,4,80.0,Rodilla adelantada
+2025-09-04 00:00:00,María,Sentadilla (Squat),24,16,8,66.67,Cuerpo no recto
+2025-09-06 00:00:00,María,Flexiones (Push-up),9,7,2,77.78,Sentadilla no profunda
+2025-09-08 00:00:00,María,Flexiones (Push-up),23,17,6,73.91,Rodillas desniveladas
+2025-09-10 00:00:00,María,Flexiones (Push-up),14,11,3,78.57,Cuerpo no recto
+2025-09-12 00:00:00,María,Sentadilla (Squat),10,8,2,80.0,Cuerpo no recto
+2025-09-14 00:00:00,María,Flexiones (Push-up),23,17,6,73.91,Rodillas desniveladas
+2025-09-01 00:00:00,test,Sentadilla (Squat),20,14,6,70.0,Rodillas desniveladas
+2025-09-03 00:00:00,test,Flexiones (Push-up),10,6,4,60.0,Rodilla adelantada
+2025-09-05 00:00:00,test,Flexiones (Push-up),13,8,5,61.54,Rodillas desniveladas
+2025-09-07 00:00:00,test,Sentadilla (Squat),9,5,4,55.56,Espalda muy inclinada
+2025-09-09 00:00:00,test,Sentadilla (Squat),23,12,11,52.17,Hiperextensión de brazo
+2025-09-10 00:00:00,test,Flexiones (Push-up),9,5,4,55.56,Espalda muy inclinada
+"2025-09-13 11:42:53","test","Flexiones (Push-up)","4","4","0","100.0","Ninguno"
+"2025-09-13 11:45:01","test","Peso muerto (Deadlift)","11","2","9","18.18","Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada"
+"2025-09-13 16:18:59","Norma","Sentadilla (Squat)","7","4","3","57.14","Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada"
+"2025-09-13 16:20:41","test","Sentadilla (Squat)","7","3","4","42.86","Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada,Espalda muy inclinada"
+"2025-09-13 16:27:23","test","Peso muerto (Deadlift)","12","2","10","16.67","Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada"
+"2025-09-13 16:28:51","test","Peso muerto (Deadlift)","4","0","4","0.0","Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada,Espalda muy doblada"
+"2025-09-14 09:15:30","Sara","Flexiones (Push-up)","15","12","3","80.0","Cuerpo no recto,Cuerpo no recto,Cuerpo no recto"
+"2025-09-14 09:22:15","Sara","Flexiones (Push-up)","22","18","4","81.82","Cadera muy alta,Cadera muy alta,Cadera muy alta,Cadera muy alta"
+"2025-09-14 09:28:45","Sara","Flexiones (Push-up)","18","15","3","83.33","Rodillas dobladas,Rodillas dobladas,Rodillas dobladas"
+"2025-09-14 19:10:15","Norma","Peso muerto (Deadlift)","8","5","3","62.5","Espalda muy doblada,Espalda muy doblada,Espalda muy doblada"
+"2025-09-14 19:17:30","Norma","Peso muerto (Deadlift)","12","8","4","66.67","Rodillas desalineadas,Espalda muy doblada,Rodillas desalineadas,Espalda muy doblada""2025-09-17 16:40:45","test","Sentadilla (Squat)","0","0","0","0.0","No se detectaron repeticiones válidas"
